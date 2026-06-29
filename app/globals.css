@@ -4,6 +4,8 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* SafeHer theme */
+
 @theme inline {
   --font-heading: var(--font-poppins), var(--font-sans);
   --font-sans: var(--font-poppins), 'Poppins Fallback';

@@ -95,9 +95,12 @@ export default function StatsPage() {
         <h2 className="font-heading text-lg font-semibold">
           Check-ins this week
         </h2>
-        <div className="mt-6 flex h-40 items-end justify-between gap-3">
+        <div className="mt-6 flex h-40 justify-between gap-3">
           {week.map((d) => (
-            <div key={d.day} className="flex flex-1 flex-col items-center gap-2">
+            <div
+              key={d.day}
+              className="flex h-full flex-1 flex-col items-center gap-2"
+            >
               <div className="flex w-full flex-1 items-end">
                 <div
                   className="w-full rounded-full bg-gradient-to-t from-primary to-brand"
